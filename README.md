@@ -28,5 +28,5 @@
 
 The platform’s backend repository is currently private. If you have any questions or need assistance, feel free to reach out:
 
-- [Telegram](https://t.me/caterpillardev).
-- [Twitter](https://x.com/caterpillardev)
+- [Telegram](https://t.me/roswellecho).
+- [Twitter](https://x.com/roswellecho)
